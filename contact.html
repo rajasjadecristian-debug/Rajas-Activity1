@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>    
+    <header>
+        <nav>
+            <ul>
+                <li><a class="active" href="index.html">Home</a></li>
+                <li><a class="active" href="about.html">About</a></li>
+                <li><a class="active" href="service.html">Services</a></li>
+                <li><a class="active" href="gallery.html">Gallery</a></li>
+                <li><a class="active" href="contact.html">CONTACT</a></li>
+            </ul>
+        </nav>    
+    </header>
+
+    <h1 id="contact">CONTACT</h1>
+    
+<form action="/post" method="post" enctype="multipart/form-data">
+    <fieldset>
+        <legend>Personal Info</legend>
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+    </fieldset>
+
+    <fieldset>
+        <label for="msg">Write your message here...</label>
+            <textarea id="msg" name="msg"
+                rows="5" cols="40"
+                placeholder="Type your message here...">
+            </textarea>
+        <button type="submit">
+            Submit
+        </button>
+    </fieldset>
+</form>
+
+<fieldset>
+    <legend>Contact Info</legend>
+    <p>Email: rajas.jade_cristian@hnu.edu.ph<br>Phone: +63 981 468 2642<br>Address: Tambo, Mabini, Bohol, Philippines</p>
+</fieldset> 
+
+</body>
+</html>

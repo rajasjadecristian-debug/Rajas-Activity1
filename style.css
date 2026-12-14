@@ -1,0 +1,159 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: white;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+header h1 {
+    color: black;
+    text-align: center;
+    padding: 10px;
+    font-family:'Courier New', Courier, monospace;
+}
+
+
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    background-image: url("C:\\Users\\Jade\\Documents\\Website\\Rajas-Website\\images\\YellowtoOrange.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+
+
+ul {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+}
+
+li {
+    background-color: #ff9b36;
+    display: inline-block;
+    margin: 20px;
+    color: rgb(0, 0, 0);
+    border-radius: 3px;
+}
+
+li:hover {
+    background-color: #e4ed33;
+}
+
+.active {
+    text-decoration: none;
+    color: black;
+}
+
+#intro {
+    width: 800px;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: center;
+    margin: 20px auto;
+    font-size: 20px;
+}
+
+.aboutme {
+    margin: 50px;
+    font-size: 1.2em;
+    border-radius: 5px;
+}
+
+#home {
+    text-align: center;
+    margin: 30px;
+    font-size: 40px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+
+#about {
+    text-align: center;
+    margin: 30px;
+    font-size: 40px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+
+#services {
+    text-align: center;
+    margin: 30px;
+    font-size: 40px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+
+#gallery {
+    text-align: center;
+    margin: 30px;
+    font-size: 40px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+
+#contact {
+    text-align: center;
+    margin: 30px;
+    font-size: 40px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+
+h1 {
+    text-align: center;
+    margin: 30px;
+    font-size: 100px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+
+h2 {
+    margin: 30px;
+    font-size: 40px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+
+fieldset {
+    background-color: #ffe136;
+    width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+#name, #email, #message {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+#skills {
+    text-align: center;
+    margin: 30px;
+    font-size: 40px;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+    background linear-gradient(
+    135deg, var(--brand), #4f8cff);
+    border: 2px solid #f5d547;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px
+rgba(0,0,0,.25);
+}
+
+.skill-card {
+    border-radius: 5px;
+    padding: 20px;
+    margin: 20px;
+    text-align: center;
+    width: 300px;
+}
+
+.pictures img{
+    width: 200px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: inline-block;
+}
